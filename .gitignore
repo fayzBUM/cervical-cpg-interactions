@@ -1,0 +1,11 @@
+# data and results are not shared here (all data are public; see README)
+*.rds
+*.RData
+*.csv
+*.gz
+*.txt
+*.xlsx
+*.png
+*.pdf
+.Rhistory
+.Rproj.user/
