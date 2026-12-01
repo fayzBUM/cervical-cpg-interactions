@@ -2,7 +2,7 @@
 
 R code for the study:
 
-> FayzMinhaj. *Do CpG–CpG interactions improve epigenetic age prediction in normal cervical tissue? A leakage-controlled evaluation with positive controls.* (submitted to *Computational Biology and Chemistry*)
+> *Do CpG–CpG interactions improve epigenetic age prediction in normal cervical tissue? A leakage-controlled evaluation with positive controls.* 
 
 The analysis compares linear (Ridge, LASSO, Elastic Net) and tree-based (Random Forest, LightGBM, XGBoost) age predictors in 197 normal cervical methylation samples, tests SHAP interaction values against null models, ablation and a repeated positive control, audits sources of data leakage (including ComBat batch correction with an age covariate), and compares results with whole blood and cervical tumours.
 
